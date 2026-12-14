@@ -1,0 +1,16 @@
+# Generated reports and logs
+reports/
+*.log
+TestResults/
+testResults.xml
+
+# Secrets
+.env
+*.pfx
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
