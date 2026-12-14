@@ -1,0 +1,13 @@
+{
+  "ComputerName": "DEMO-LT-0177",
+  "OSCaption": "Microsoft Windows 11 Enterprise",
+  "OSBuild": 22631,
+  "BitLockerOn": true,
+  "SecureBootOn": true,
+  "TpmReady": true,
+  "FirewallAllProfilesOn": true,
+  "DefenderRealtimeOn": true,
+  "DefenderSignatureAgeDays": 5,
+  "DaysSinceLastUpdate": 41,
+  "PendingReboot": true
+}

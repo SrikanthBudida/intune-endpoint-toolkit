@@ -1,0 +1,11 @@
+{
+  "MinimumOSBuild": 19045,
+  "RequireBitLocker": true,
+  "RequireSecureBoot": true,
+  "RequireTpm": true,
+  "RequireFirewall": true,
+  "RequireDefenderRealtime": true,
+  "MaxDefenderSignatureAgeDays": 3,
+  "MaxDaysSinceLastUpdate": 35,
+  "AllowPendingReboot": false
+}
