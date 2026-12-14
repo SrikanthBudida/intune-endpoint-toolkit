@@ -38,7 +38,7 @@ function Get-DeviceComplianceStatus {
         return [pscustomobject]@{
             ComputerName = $name
             Compliant    = ($failed.Count -eq 0)
-            FailedRules  = @($failed.Rule)
+            FailedRules  = @($failed | ForEach-Object Rule)
             UnknownRules = @($results | Where-Object Status -eq 'Unknown' | ForEach-Object Rule)
             HealthScore  = ConvertTo-HealthScore -Results $results
             Results      = $results
